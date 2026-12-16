@@ -7,7 +7,7 @@
 
   /* ⚙️ EDIT ONLY THIS BLOCK — your school's real info */
   const SCHOOL = {
-    name: "Kappeka",
+    name: "Kapeeka",
     sub: "High School · Luweero",
     motto: "We Embrace Victory",
     phone: "+256 774 571 337",
@@ -38,7 +38,7 @@
   /* ======================================================= */
 
   const page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
-  const CREST = `<img class="crest" src="images/logo.jpg" alt="Kapeeka High School Logo">`;
+  const CREST = `<img class="crest" src="images/Screenshot 2026-12-16 045614.png" alt="Kapeeka High School Logo">`;
 
   const ICON_PHONE = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 3 5a1 1 0 0 1 1-1Z"/></svg>`;
   const ICON_MAIL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>`;
