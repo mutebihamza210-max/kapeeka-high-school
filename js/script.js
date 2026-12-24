@@ -53,7 +53,7 @@
     const f = document.createElement("link");
     f.rel = "stylesheet";
     f.dataset.fonts = "1";
-    f.href = "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700;800&display=swap";
+    f.href = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap";
     document.head.append(pre, f);
   }
 
@@ -114,6 +114,7 @@
       s.tiktok && `<a href="${s.tiktok}" target="_blank" rel="noopener" title="TikTok">♪</a>`,
       s.instagram && `<a href="${s.instagram}" target="_blank" rel="noopener" title="Instagram">◎</a>`,
       s.youtube && `<a href="${s.youtube}" target="_blank" rel="noopener" title="YouTube">▶</a>`,
+      `<a href="https://wa.me/${SCHOOL.wa}" target="_blank" rel="noopener" title="WhatsApp">◉</a>`,
     ].filter(Boolean).join("");
     footer.className = "site-footer";
     footer.innerHTML = `
@@ -127,7 +128,7 @@
             </span>
           </a>
           <p>Nurturing confident, disciplined and victorious learners through
-             quality education in Wakiso.</p>
+             quality education in Luweero.</p>
           ${social ? `<div class="social-row">${social}</div>` : ""}
         </div>
         <div>
@@ -190,6 +191,10 @@
     const run = (el) => {
       const target = parseFloat(el.dataset.target) || 0;
       const suffix = el.dataset.suffix || "";
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        el.textContent = target.toLocaleString() + suffix;
+        return;
+      }
       const start = performance.now(), dur = 1500;
       const step = (now) => {
         const p = Math.min((now - start) / dur, 1);
